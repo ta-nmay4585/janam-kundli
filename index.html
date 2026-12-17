@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janam Kundli – Free Online Birth Chart</title>
+<meta name="claude:search" content="A free online Janam Kundli (Vedic birth chart) generator with a light, traditional look. Enter date, time and place of birth to get North Indian and South Indian Lagna and Navamsa charts, a planetary positions table, Vimshottari Dasha periods and a short summary. Also called kundali, horoscope or Jyotish chart maker.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site"><div class="wrap">
+  <div class="brand">Janam Kundli</div>
+  <div class="tagline">Vedic birth chart · Lahiri ayanamsa</div>
+</div></header>
+
+<main class="wrap">
+  <div class="intro">
+    <h1>Free Janam Kundli online</h1>
+    <p>Enter your birth details to see your Lagna chart, Navamsa chart, planetary positions and Dasha periods.</p>
+  </div>
+
+  <section class="panel" aria-labelledby="fh">
+    <h2 id="fh">Birth details</h2>
+    <div class="body">
+      <form id="f" autocomplete="off" novalidate>
+        <div class="fgrid">
+          <div class="full"><label for="name">Name <span class="opt">(optional)</span></label><input id="name" type="text" maxlength="60"></div>
+          <div>
+            <span class="lab">Date of birth</span>
+            <div class="trio t3">
+              <select id="day" aria-label="Day"></select>
+              <select id="month" aria-label="Month"></select>
+              <input id="year" type="number" min="1800" max="2100" placeholder="Year" aria-label="Year" inputmode="numeric">
+            </div>
+          </div>
+          <div>
+            <span class="lab">Time of birth</span>
+            <div class="trio t3b">
+              <select id="hour" aria-label="Hour"></select>
+              <select id="min" aria-label="Minute"></select>
+              <select id="ampm" aria-label="AM or PM"><option>AM</option><option>PM</option></select>
+            </div>
+          </div>
+          <div class="full place">
+            <label for="place">Place of birth</label>
+            <input id="place" type="text" placeholder="Type your city, e.g. Pune" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list">
+            <ul class="suggest" id="suggest" role="listbox" hidden></ul>
+            <p class="note" id="placeNote">Choose a city from the list. Not listed? Open “Coordinates and time zone” below and type them in.</p>
+          </div>
+        </div>
+        <details class="adv" id="advd">
+          <summary>Coordinates and time zone</summary>
+          <div class="g3">
+            <div><label for="lat">Latitude (north +)</label><input id="lat" type="number" step="0.0001" inputmode="decimal" placeholder="e.g. 18.5204"></div>
+            <div><label for="lon">Longitude (east +)</label><input id="lon" type="number" step="0.0001" inputmode="decimal" placeholder="e.g. 73.8567"></div>
+            <div><label for="tz">UTC offset (hours)</label><input id="tz" type="number" step="0.25" inputmode="decimal" placeholder="e.g. 5.5"></div>
+          </div>
+          <p class="note">Use the offset that applied on the birth date, including daylight saving if any. India is +5.5.</p>
+        </details>
+        <div class="actions">
+          <button class="btn" type="submit">Show my Kundli</button>
+          <button class="btn2" type="button" id="sample">Fill sample details</button>
+        </div>
+        <div id="err" role="alert"></div>
+      </form>
+    </div>
+  </section>
+
+  <div id="out" hidden>
+    <section class="panel" aria-live="polite">
+      <h2 id="who">Basic details</h2>
+      <div class="body"><div class="two"><table class="kv"><tbody id="kv1"></tbody></table><table class="kv"><tbody id="kv2"></tbody></table></div></div>
+    </section>
+
+    <section class="panel">
+      <h2>Summary</h2>
+      <div class="body"><ul class="sum" id="plain"></ul>
+      <p class="note">Written from fixed rules about each placement. It is general guidance, not a prediction.</p></div>
+    </section>
+
+    <section class="panel">
+      <h2>Kundli charts</h2>
+      <div class="body">
+        <div class="tabs" role="tablist">
+          <button type="button" role="tab" id="bN" aria-selected="true">North Indian</button>
+          <button type="button" role="tab" id="bS" aria-selected="false">South Indian</button>
+        </div>
+        <div class="charts" id="charts"></div>
+        <p class="note" style="text-align:center">Asc = Lagna &nbsp;·&nbsp; * = retrograde &nbsp;·&nbsp; small numbers = zodiac sign (1 Aries … 12 Pisces)</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Planetary positions</h2>
+      <div class="body tw"><table id="tbl"><thead><tr><th>Planet</th><th>Sign</th><th>Degree</th><th>Nakshatra (pada)</th><th>House</th><th>Navamsa</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+    </section>
+
+    <section class="panel">
+      <h2>Vimshottari Dasha</h2>
+      <div class="body">
+        <p class="note" id="dnote" style="margin-top:0"></p>
+        <div class="two" style="margin-top:12px">
+          <div><h3 style="font-size:15px;margin-bottom:6px">Mahadasha</h3><table><thead><tr><th>Planet</th><th>From</th><th>To</th></tr></thead><tbody id="maha"></tbody></table></div>
+          <div><h3 style="font-size:15px;margin-bottom:6px" id="antH">Antardasha</h3><table><thead><tr><th>Planet</th><th>From</th><th>To</th></tr></thead><tbody id="antar"></tbody></table></div>
+        </div>
+      </div>
+    </section>
+
+    <p class="foot" id="calcNote"></p>
+  </div>
+  <p class="foot">Positions are calculated in your browser with a compact astronomical model (accurate to a few arc-minutes). The Lagna moves about 1° every 4 minutes, so the birth time should be as exact as possible.</p>
+</main>
+
+<script src="js/cities.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
