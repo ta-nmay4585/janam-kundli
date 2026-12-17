@@ -153,35 +153,160 @@ Itanagar|Arunachal Pradesh|27.08|93.61
 Panaji|Goa|15.49|73.83
 Margao|Goa|15.27|73.96
 Puducherry|Puducherry|11.94|79.81
-Port Blair|Andaman and Nicobar Islands|11.62|92.73`;
-  const WORLD = `Kathmandu|Nepal|27.72|85.32|5.75
-Pokhara|Nepal|28.21|83.99|5.75
-Colombo|Sri Lanka|6.93|79.86|5.5
-Dhaka|Bangladesh|23.81|90.41|6
-Karachi|Pakistan|24.86|67.00|5
-Lahore|Pakistan|31.52|74.36|5
-Islamabad|Pakistan|33.68|73.05|5
-Thimphu|Bhutan|27.47|89.64|6
-Dubai|United Arab Emirates|25.20|55.27|4
-Abu Dhabi|United Arab Emirates|24.45|54.38|4
-Doha|Qatar|25.29|51.53|3
-Muscat|Oman|23.59|58.41|4
-Riyadh|Saudi Arabia|24.71|46.68|3
-Singapore|Singapore|1.35|103.82|8
-Kuala Lumpur|Malaysia|3.14|101.69|8
-London|United Kingdom|51.51|-0.13|0
-New York|United States|40.71|-74.01|-5
-Chicago|United States|41.88|-87.63|-6
-Los Angeles|United States|34.05|-118.24|-8
-San Francisco|United States|37.77|-122.42|-8
-Houston|United States|29.76|-95.37|-6
-Toronto|Canada|43.65|-79.38|-5
-Sydney|Australia|-33.87|151.21|10
-Melbourne|Australia|-37.81|144.96|10
-Johannesburg|South Africa|-26.20|28.05|2
-Nairobi|Kenya|-1.29|36.82|3`;
+Port Blair|Andaman and Nicobar Islands|11.62|92.73
+Dwarka|Gujarat|22.24|68.97
+Dwarka|Delhi|28.59|77.05
+Somnath|Gujarat|20.89|70.40
+Veraval|Gujarat|20.91|70.37
+Porbandar|Gujarat|21.64|69.60
+Bhuj|Gujarat|23.25|69.67
+Mehsana|Gujarat|23.60|72.37
+Anand|Gujarat|22.56|72.93
+Nadiad|Gujarat|22.69|72.86
+Bharuch|Gujarat|21.71|72.99
+Navsari|Gujarat|20.95|72.93
+Valsad|Gujarat|20.59|72.93
+Morbi|Gujarat|22.82|70.84
+Palanpur|Gujarat|24.17|72.43
+Surendranagar|Gujarat|22.73|71.64
+Pushkar|Rajasthan|26.49|74.55
+Sikar|Rajasthan|27.61|75.14
+Bhilwara|Rajasthan|25.35|74.64
+Sri Ganganagar|Rajasthan|29.92|73.88
+Pali|Rajasthan|25.77|73.33
+Tonk|Rajasthan|26.17|75.79
+Chittorgarh|Rajasthan|24.88|74.63
+Nathdwara|Rajasthan|24.93|73.82
+Mount Abu|Rajasthan|24.59|72.71
+Vrindavan|Uttar Pradesh|27.58|77.70
+Etawah|Uttar Pradesh|26.78|79.02
+Rae Bareli|Uttar Pradesh|26.22|81.23
+Sultanpur|Uttar Pradesh|26.26|82.07
+Azamgarh|Uttar Pradesh|26.07|83.19
+Mirzapur|Uttar Pradesh|25.15|82.57
+Basti|Uttar Pradesh|26.80|82.76
+Bijnor|Uttar Pradesh|29.37|78.14
+Rampur|Uttar Pradesh|28.80|79.03
+Shahjahanpur|Uttar Pradesh|27.88|79.91
+Sitapur|Uttar Pradesh|27.57|80.68
+Hardoi|Uttar Pradesh|27.40|80.13
+Budaun|Uttar Pradesh|28.04|79.12
+Banda|Uttar Pradesh|25.48|80.34
+Chitrakoot|Uttar Pradesh|25.20|80.90
+Darjeeling|West Bengal|27.04|88.26
+Kharagpur|West Bengal|22.35|87.23
+Haldia|West Bengal|22.07|88.07
+Bardhaman|West Bengal|23.23|87.86
+Malda|West Bengal|25.01|88.14
+Cooch Behar|West Bengal|26.32|89.45
+Bodh Gaya|Bihar|24.70|84.99
+Arrah|Bihar|25.56|84.67
+Chapra|Bihar|25.78|84.75
+Begusarai|Bihar|25.42|86.13
+Katihar|Bihar|25.55|87.57
+Hazaribagh|Jharkhand|23.99|85.36
+Deoghar|Jharkhand|24.48|86.70
+Dumka|Jharkhand|24.27|87.25
+Berhampur|Odisha|19.31|84.79
+Balasore|Odisha|21.49|86.93
+Jagdalpur|Chhattisgarh|19.07|82.02
+Korba|Chhattisgarh|22.36|82.75
+Durg|Chhattisgarh|21.19|81.28
+Khandwa|Madhya Pradesh|21.83|76.35
+Burhanpur|Madhya Pradesh|21.31|76.23
+Dewas|Madhya Pradesh|22.97|76.05
+Chhindwara|Madhya Pradesh|22.06|78.94
+Mandsaur|Madhya Pradesh|24.07|75.07
+Neemuch|Madhya Pradesh|24.47|74.87
+Vidisha|Madhya Pradesh|23.52|77.81
+Hoshiarpur|Punjab|31.53|75.91
+Pathankot|Punjab|32.27|75.65
+Sangrur|Punjab|30.25|75.84
+Moga|Punjab|30.82|75.17
+Sirsa|Haryana|29.53|75.03
+Bhiwani|Haryana|28.79|76.13
+Sonipat|Haryana|28.99|77.02
+Yamunanagar|Haryana|30.13|77.27
+Rewari|Haryana|28.20|76.62
+Mandi|Himachal Pradesh|31.71|76.93
+Solan|Himachal Pradesh|30.91|77.10
+Kullu|Himachal Pradesh|31.96|77.11
+Pithoragarh|Uttarakhand|29.58|80.21
+Almora|Uttarakhand|29.60|79.66
+Mussoorie|Uttarakhand|30.46|78.07
+Anantnag|Jammu and Kashmir|33.73|75.15
+Baramulla|Jammu and Kashmir|34.20|74.34
+Kargil|Ladakh|34.56|76.13
+Sangli|Maharashtra|16.85|74.56
+Satara|Maharashtra|17.68|74.00
+Latur|Maharashtra|18.41|76.56
+Nanded|Maharashtra|19.14|77.32
+Jalgaon|Maharashtra|21.01|75.57
+Akola|Maharashtra|20.71|77.00
+Ahmednagar|Maharashtra|19.09|74.74
+Shirdi|Maharashtra|19.77|74.48
+Dhule|Maharashtra|20.90|74.78
+Chandrapur|Maharashtra|19.96|79.30
+Wardha|Maharashtra|20.75|78.60
+Ratnagiri|Maharashtra|16.99|73.30
+Karwar|Karnataka|14.81|74.13
+Udupi|Karnataka|13.34|74.74
+Shivamogga|Karnataka|13.93|75.57
+Davangere|Karnataka|14.47|75.92
+Tumakuru|Karnataka|13.34|77.10
+Hassan|Karnataka|13.01|76.10
+Vijayapura|Karnataka|16.83|75.71
+Raichur|Karnataka|16.21|77.36
+Thoothukudi|Tamil Nadu|8.76|78.13
+Kanyakumari|Tamil Nadu|8.09|77.54
+Dindigul|Tamil Nadu|10.37|77.98
+Karur|Tamil Nadu|10.96|78.08
+Tiruppur|Tamil Nadu|11.11|77.34
+Kumbakonam|Tamil Nadu|10.96|79.38
+Rameswaram|Tamil Nadu|9.29|79.31
+Alappuzha|Kerala|9.49|76.34
+Kottayam|Kerala|9.59|76.52
+Malappuram|Kerala|11.07|76.07
+Ongole|Andhra Pradesh|15.50|80.05
+Anantapur|Andhra Pradesh|14.68|77.60
+Kadapa|Andhra Pradesh|14.47|78.82
+Eluru|Andhra Pradesh|16.71|81.10
+Machilipatnam|Andhra Pradesh|16.19|81.14
+Bhimavaram|Andhra Pradesh|16.54|81.52
+Chittoor|Andhra Pradesh|13.22|79.10
+Srikakulam|Andhra Pradesh|18.30|83.90
+Vizianagaram|Andhra Pradesh|18.11|83.40
+Mahabubnagar|Telangana|16.74|77.99
+Adilabad|Telangana|19.66|78.53
+Nalgonda|Telangana|17.06|79.27`;
+  const WORLD = `Kathmandu|Nepal|27.72|85.32|5.75|Asia/Kathmandu
+Pokhara|Nepal|28.21|83.99|5.75|Asia/Kathmandu
+Colombo|Sri Lanka|6.93|79.86|5.5|Asia/Colombo
+Dhaka|Bangladesh|23.81|90.41|6|Asia/Dhaka
+Karachi|Pakistan|24.86|67.00|5|Asia/Karachi
+Lahore|Pakistan|31.52|74.36|5|Asia/Karachi
+Islamabad|Pakistan|33.68|73.05|5|Asia/Karachi
+Thimphu|Bhutan|27.47|89.64|6|Asia/Thimphu
+Dubai|United Arab Emirates|25.20|55.27|4|Asia/Dubai
+Abu Dhabi|United Arab Emirates|24.45|54.38|4|Asia/Dubai
+Doha|Qatar|25.29|51.53|3|Asia/Qatar
+Muscat|Oman|23.59|58.41|4|Asia/Muscat
+Riyadh|Saudi Arabia|24.71|46.68|3|Asia/Riyadh
+Singapore|Singapore|1.35|103.82|8|Asia/Singapore
+Kuala Lumpur|Malaysia|3.14|101.69|8|Asia/Kuala_Lumpur
+London|United Kingdom|51.51|-0.13|0|Europe/London
+New York|United States|40.71|-74.01|-5|America/New_York
+Chicago|United States|41.88|-87.63|-6|America/Chicago
+Los Angeles|United States|34.05|-118.24|-8|America/Los_Angeles
+San Francisco|United States|37.77|-122.42|-8|America/Los_Angeles
+Houston|United States|29.76|-95.37|-6|America/Chicago
+Toronto|Canada|43.65|-79.38|-5|America/Toronto
+Sydney|Australia|-33.87|151.21|10|Australia/Sydney
+Melbourne|Australia|-37.81|144.96|10|Australia/Melbourne
+Johannesburg|South Africa|-26.20|28.05|2|Africa/Johannesburg
+Nairobi|Kenya|-1.29|36.82|3|Africa/Nairobi`;
   const out = [];
-  IN.split('\n').forEach(l => { const [n, s, la, lo] = l.split('|'); out.push({ name: n, label: n + ', ' + s + ', India', lat: +la, lon: +lo, tz: 5.5 }); });
-  WORLD.split('\n').forEach(l => { const [n, s, la, lo, tz] = l.split('|'); out.push({ name: n, label: n + ', ' + s, lat: +la, lon: +lo, tz: +tz }); });
+  IN.split('\n').forEach(l => { const [n, s, la, lo] = l.split('|'); out.push({ name: n, label: n + ', ' + s + ', India', lat: +la, lon: +lo, tz: 5.5, tzName: 'Asia/Kolkata' }); });
+  WORLD.split('\n').forEach(l => { const [n, s, la, lo, tz, zn] = l.split('|'); out.push({ name: n, label: n + ', ' + s, lat: +la, lon: +lo, tz: +tz, tzName: zn }); });
   return out;
 })();
